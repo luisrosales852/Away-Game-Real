@@ -1,0 +1,2 @@
+Porfavor mira en el one drive 
+https://tecmx-my.sharepoint.com/shared?listurl=https%3A%2F%2Ftecmx%2Dmy%2Esharepoint%2Ecom%2Fpersonal%2Fclausolis%5Ftec%5Fmx%2FDocuments&csf=1&web=1&e=ehfEID&id=%2Fpersonal%2Fclausolis%5Ftec%5Fmx%2FDocuments%2FAlumnos%2FFJ2026%2FTC2005B%5FGrupo401%2F6%5FBlanco&FolderCTID=0x0120001F54B220BC264946BFB9D86CFB8BB69C
